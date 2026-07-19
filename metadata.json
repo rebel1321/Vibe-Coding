@@ -1,0 +1,6 @@
+{
+  "name": "Vedic Astrology Horizon",
+  "description": "An immersive Vedic Astrology application that predicts daily fortune, recommends lucky colors, calculates Shubh Muhurats (auspicious times), and displays Kundali charts in multiple languages (English, Hindi, Kannada, Tamil).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
